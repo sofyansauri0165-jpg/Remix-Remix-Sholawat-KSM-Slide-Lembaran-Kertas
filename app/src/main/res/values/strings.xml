@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sholawat KSM</string>
+    <string name="wordmark_title">Sholawat KSM</string>
+    <string name="wordmark_cd">Kembali ke Sampul</string>
+    <string name="action_fullscreen">Layar Penuh</string>
+    <string name="action_exit_fullscreen">Keluar Layar Penuh</string>
+    <string name="action_prev">Sebelumnya</string>
+    <string name="action_next">Berikutnya</string>
+    <string name="cd_prev_sheet">Lembar Sebelumnya</string>
+    <string name="cd_next_sheet">Lembar Berikutnya</string>
+    <string name="mode_single">1 Lembar</string>
+    <string name="mode_spread">2 Lembar</string>
+    <string name="cd_zoom_out">Perkecil kertas</string>
+    <string name="cd_zoom_reset">Reset ukuran kertas</string>
+    <string name="cd_zoom_in">Perbesar kertas</string>
+    <string name="cd_sound_on">Matikan suara kertas</string>
+    <string name="cd_sound_off">Aktifkan suara kertas</string>
+    <string name="cd_theme_light">Ganti ke mode siang</string>
+    <string name="cd_theme_dark">Ganti ke mode malam</string>
+    <string name="action_contents">Daftar Isi</string>
+    <string name="drawer_title">Daftar Lembaran</string>
+    <string name="drawer_subtitle_format">%1$d Lembar · Sholawat Rutinan Malam Minggu</string>
+    <string name="cd_close_drawer">Tutup Daftar Lembaran</string>
+    <string name="loading_title">Membuka Lembaran Kitab Sholawat</string>
+    <string name="loading_subtitle">Menyiapkan halaman beresolusi tinggi…</string>
+    <string name="preparing_sheet_format">Menyiapkan Lembar %1$02d…</string>
+    <string name="error_title">Dokumen Tidak Dapat Dibuka</string>
+    <string name="sheet_single_format">Lembar %1$02d / %2$d</string>
+    <string name="sheet_spread_format">Lembar %1$02d–%2$02d / %3$d</string>
+    <string name="cd_corner_prev">Lipat sudut kiri untuk kembali ke lembar sebelumnya</string>
+    <string name="cd_corner_next">Lipat sudut kanan untuk ke lembar berikutnya</string>
+    <string name="cd_thumb_preview_format">Pratinjau lembar %1$d</string>
+</resources>
